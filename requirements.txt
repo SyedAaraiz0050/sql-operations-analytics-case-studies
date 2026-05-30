@@ -1,0 +1,2 @@
+# No third-party Python packages are required.
+# The telecom seed generator uses only the Python standard library.
